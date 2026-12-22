@@ -1,0 +1,2 @@
+-keep class com.example.childapp.models.** { *; }
+-dontwarn com.google.firebase.**
