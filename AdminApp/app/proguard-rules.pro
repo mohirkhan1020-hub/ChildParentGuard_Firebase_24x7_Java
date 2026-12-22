@@ -1,0 +1,2 @@
+-keep class com.example.adminapp.models.** { *; }
+-dontwarn com.google.firebase.**
