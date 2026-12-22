@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/slate_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvLiveChildStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@color/white"
+            android:padding="14dp"
+            android:text="Checking Child Status..."
+            android:textColor="@color/ink"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnInstantFreeze"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:backgroundTint="@color/danger"
+            android:text="Instant Block (Freeze Phone)"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnOpenMap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/brand"
+            android:text="Live GPS Map &amp; Geofence"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnOpenCam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/brand"
+            android:text="Remote Camera"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnOpenMirror"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/brand"
+            android:text="Screen Mirror"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnOpenAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/brand"
+            android:text="Urgent Ring / One-Way Audio"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnOpenChores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/mint"
+            android:text="Chore &amp; Study Bonus Manager"
+            android:textColor="@color/white" />
+    </LinearLayout>
+</ScrollView>
